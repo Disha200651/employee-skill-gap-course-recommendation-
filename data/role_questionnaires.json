@@ -1,0 +1,268 @@
+{
+  "version": "1.0",
+  "description": "Short role-specific readiness check-ins. Answers calibrate resume claims and pace the learning path.",
+  "weekly_hours_options": [
+    {"id": "light", "label": "Under 2 h / week", "hours": 1},
+    {"id": "steady", "label": "2–4 h / week", "hours": 3},
+    {"id": "focused", "label": "5–7 h / week", "hours": 6},
+    {"id": "intensive", "label": "8+ h / week", "hours": 10}
+  ],
+  "roles": {
+    "ROLE-BE": [
+      {"id": "be_api", "prompt": "Shipped REST APIs in production", "skill_ids": ["rest-apis", "fastapi", "microservices"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Course or practice", "value": 1},
+        {"id": "shipped", "label": "Shipped to production", "value": 2},
+        {"id": "owned", "label": "Designed and owned", "value": 3}
+      ]},
+      {"id": "be_python", "prompt": "Built backend services with Python", "skill_ids": ["python", "fastapi"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Scripts or coursework", "value": 1},
+        {"id": "shipped", "label": "Shipped services", "value": 2},
+        {"id": "owned", "label": "Owned in production", "value": 3}
+      ]},
+      {"id": "be_db", "prompt": "Designed or tuned relational schemas", "skill_ids": ["sql", "postgresql"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Wrote basic queries", "value": 1},
+        {"id": "shipped", "label": "Designed schemas", "value": 2},
+        {"id": "owned", "label": "Tuned at scale", "value": 3}
+      ]},
+      {"id": "be_containers", "prompt": "Packaged and deployed services with Docker", "skill_ids": ["docker", "microservices"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Built local images", "value": 1},
+        {"id": "shipped", "label": "Deployed containers", "value": 2},
+        {"id": "owned", "label": "Owned container platform", "value": 3}
+      ]},
+      {"id": "be_scale", "prompt": "Handled queues, events, or service scaling", "skill_ids": ["microservices", "rest-apis"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Studied patterns", "value": 1},
+        {"id": "shipped", "label": "Shipped async flows", "value": 2},
+        {"id": "owned", "label": "Owned scale incidents", "value": 3}
+      ]}
+    ],
+    "ROLE-FS": [
+      {"id": "fs_ui", "prompt": "Built responsive React interfaces", "skill_ids": ["react", "html-css", "typescript"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Practice projects", "value": 1},
+        {"id": "shipped", "label": "Shipped features", "value": 2},
+        {"id": "owned", "label": "Owned a product UI", "value": 3}
+      ]},
+      {"id": "fs_ts", "prompt": "Shipped typed code in TypeScript", "skill_ids": ["typescript", "nodejs"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Course projects", "value": 1},
+        {"id": "shipped", "label": "Shipped features", "value": 2},
+        {"id": "owned", "label": "Set team standards", "value": 3}
+      ]},
+      {"id": "fs_api", "prompt": "Connected frontend to REST APIs", "skill_ids": ["rest-apis", "nodejs"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Tutorial projects", "value": 1},
+        {"id": "shipped", "label": "Shipped integrations", "value": 2},
+        {"id": "owned", "label": "Designed the contract", "value": 3}
+      ]},
+      {"id": "fs_db", "prompt": "Modeled app data and wrote SQL queries", "skill_ids": ["sql"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Basic queries", "value": 1},
+        {"id": "shipped", "label": "Built data models", "value": 2},
+        {"id": "owned", "label": "Optimized schemas", "value": 3}
+      ]},
+      {"id": "fs_layout", "prompt": "Handled responsive layouts and accessibility", "skill_ids": ["html-css", "react"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Basic styling", "value": 1},
+        {"id": "shipped", "label": "Built responsive UI", "value": 2},
+        {"id": "owned", "label": "Set accessibility bar", "value": 3}
+      ]}
+    ],
+    "ROLE-DA": [
+      {"id": "da_sql", "prompt": "Wrote joins and window functions for analysis", "skill_ids": ["sql"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Simple selects", "value": 1},
+        {"id": "shipped", "label": "Complex analysis queries", "value": 2},
+        {"id": "owned", "label": "Tuned analytics models", "value": 3}
+      ]},
+      {"id": "da_explore", "prompt": "Cleaned and explored data with Python or pandas", "skill_ids": ["python", "pandas", "data-analysis"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Notebook practice", "value": 1},
+        {"id": "shipped", "label": "Owned analysis", "value": 2},
+        {"id": "owned", "label": "Built reusable pipelines", "value": 3}
+      ]},
+      {"id": "da_stats", "prompt": "Applied statistics or hypothesis tests to decisions", "skill_ids": ["statistics"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Course exercises", "value": 1},
+        {"id": "shipped", "label": "Used in analysis", "value": 2},
+        {"id": "owned", "label": "Led experiment design", "value": 3}
+      ]},
+      {"id": "da_viz", "prompt": "Built charts or dashboards for stakeholders", "skill_ids": ["data-visualization", "data-analysis"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Practice charts", "value": 1},
+        {"id": "shipped", "label": "Shipped dashboards", "value": 2},
+        {"id": "owned", "label": "Owned reporting suite", "value": 3}
+      ]},
+      {"id": "da_story", "prompt": "Presented an insight that changed a decision", "skill_ids": ["data-analysis", "data-visualization"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Class presentations", "value": 1},
+        {"id": "shipped", "label": "Presented to a team", "value": 2},
+        {"id": "owned", "label": "Influenced leadership", "value": 3}
+      ]}
+    ],
+    "ROLE-MLE": [
+      {"id": "mle_python", "prompt": "Built ML pipelines in Python", "skill_ids": ["python", "scikit-learn"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Notebook models", "value": 1},
+        {"id": "shipped", "label": "Production pipeline", "value": 2},
+        {"id": "owned", "label": "Owned ML platform code", "value": 3}
+      ]},
+      {"id": "mle_train", "prompt": "Trained and evaluated supervised models", "skill_ids": ["machine-learning", "scikit-learn"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Course projects", "value": 1},
+        {"id": "shipped", "label": "Deployed model", "value": 2},
+        {"id": "owned", "label": "Owned model quality", "value": 3}
+      ]},
+      {"id": "mle_deep", "prompt": "Implemented neural networks with PyTorch or TensorFlow", "skill_ids": ["deep-learning", "pytorch", "tensorflow"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Tutorial models", "value": 1},
+        {"id": "shipped", "label": "Trained real models", "value": 2},
+        {"id": "owned", "label": "Owned deep learning system", "value": 3}
+      ]},
+      {"id": "mle_deploy", "prompt": "Deployed or monitored models in production", "skill_ids": ["mlops", "docker"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Local serving only", "value": 1},
+        {"id": "shipped", "label": "Deployed and monitored", "value": 2},
+        {"id": "owned", "label": "Owned lifecycle", "value": 3}
+      ]},
+      {"id": "mle_data", "prompt": "Prepared training data with SQL and pandas", "skill_ids": ["sql", "python"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Clean CSV files", "value": 1},
+        {"id": "shipped", "label": "Built feature queries", "value": 2},
+        {"id": "owned", "label": "Owned data pipeline", "value": 3}
+      ]}
+    ],
+    "ROLE-DEVOPS": [
+      {"id": "dev_containers", "prompt": "Built and ran container images with Docker", "skill_ids": ["docker"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Local builds", "value": 1},
+        {"id": "shipped", "label": "Shipped containers", "value": 2},
+        {"id": "owned", "label": "Owned image standards", "value": 3}
+      ]},
+      {"id": "dev_k8s", "prompt": "Deployed and operated workloads on Kubernetes", "skill_ids": ["kubernetes"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Local cluster practice", "value": 1},
+        {"id": "shipped", "label": "Ran production clusters", "value": 2},
+        {"id": "owned", "label": "Owned cluster reliability", "value": 3}
+      ]},
+      {"id": "dev_cicd", "prompt": "Built automated CI/CD release pipelines", "skill_ids": ["ci-cd"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Simple job scripts", "value": 1},
+        {"id": "shipped", "label": "Owned release pipeline", "value": 2},
+        {"id": "owned", "label": "Designed delivery platform", "value": 3}
+      ]},
+      {"id": "dev_iac", "prompt": "Provisioned cloud infrastructure with Terraform", "skill_ids": ["terraform", "aws"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Sample modules", "value": 1},
+        {"id": "shipped", "label": "Shipped IaC", "value": 2},
+        {"id": "owned", "label": "Owned cloud landing zone", "value": 3}
+      ]},
+      {"id": "dev_linux", "prompt": "Debugged Linux servers with Bash and monitoring", "skill_ids": ["linux", "bash", "monitoring"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Common commands", "value": 1},
+        {"id": "shipped", "label": "On-call troubleshooting", "value": 2},
+        {"id": "owned", "label": "Owned observability", "value": 3}
+      ]}
+    ],
+    "ROLE-QA": [
+      {"id": "qa_auto", "prompt": "Wrote automated browser tests with Playwright or Cypress", "skill_ids": ["test-automation", "playwright", "cypress"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Practice scripts", "value": 1},
+        {"id": "shipped", "label": "Owned test suite", "value": 2},
+        {"id": "owned", "label": "Set framework standards", "value": 3}
+      ]},
+      {"id": "qa_api", "prompt": "Tested REST APIs for contracts and edge cases", "skill_ids": ["api-testing", "rest-apis"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Manual requests", "value": 1},
+        {"id": "shipped", "label": "Automated API suites", "value": 2},
+        {"id": "owned", "label": "Owned contract testing", "value": 3}
+      ]},
+      {"id": "qa_code", "prompt": "Built test utilities in TypeScript or Python", "skill_ids": ["typescript", "python"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Simple helper scripts", "value": 1},
+        {"id": "shipped", "label": "Shared test framework", "value": 2},
+        {"id": "owned", "label": "Owned tooling", "value": 3}
+      ]},
+      {"id": "qa_unit", "prompt": "Wrote unit or integration tests in CI", "skill_ids": ["unit-testing", "ci-cd"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Local unit tests", "value": 1},
+        {"id": "shipped", "label": "CI quality gates", "value": 2},
+        {"id": "owned", "label": "Owned test strategy", "value": 3}
+      ]},
+      {"id": "qa_data", "prompt": "Validated data with SQL", "skill_ids": ["sql"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Basic queries", "value": 1},
+        {"id": "shipped", "label": "Test data validation", "value": 2},
+        {"id": "owned", "label": "Owned data checks", "value": 3}
+      ]}
+    ],
+    "ROLE-CA": [
+      {"id": "ca_cloud", "prompt": "Designed and operated AWS workloads", "skill_ids": ["aws"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Lab projects", "value": 1},
+        {"id": "shipped", "label": "Production workloads", "value": 2},
+        {"id": "owned", "label": "Owned cloud architecture", "value": 3}
+      ]},
+      {"id": "ca_k8s", "prompt": "Ran Kubernetes clusters in production", "skill_ids": ["kubernetes", "docker"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Local cluster practice", "value": 1},
+        {"id": "shipped", "label": "Production clusters", "value": 2},
+        {"id": "owned", "label": "Owned platform design", "value": 3}
+      ]},
+      {"id": "ca_iac", "prompt": "Wrote reusable Terraform modules", "skill_ids": ["terraform"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Sample modules", "value": 1},
+        {"id": "shipped", "label": "Shared modules", "value": 2},
+        {"id": "owned", "label": "Owned IaC standards", "value": 3}
+      ]},
+      {"id": "ca_arch", "prompt": "Designed microservices or distributed systems", "skill_ids": ["microservices", "docker"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Studied patterns", "value": 1},
+        {"id": "shipped", "label": "Designed services", "value": 2},
+        {"id": "owned", "label": "Owned system architecture", "value": 3}
+      ]},
+      {"id": "ca_security", "prompt": "Implemented IAM, monitoring, and secure network boundaries", "skill_ids": ["iam", "monitoring", "network-security"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Lab exercises", "value": 1},
+        {"id": "shipped", "label": "Production controls", "value": 2},
+        {"id": "owned", "label": "Owned security posture", "value": 3}
+      ]}
+    ],
+    "ROLE-SEC": [
+      {"id": "sec_app", "prompt": "Threat-modeled or secured application code", "skill_ids": ["application-security"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Secure coding practice", "value": 1},
+        {"id": "shipped", "label": "Ran security reviews", "value": 2},
+        {"id": "owned", "label": "Owned AppSec program", "value": 3}
+      ]},
+      {"id": "sec_auth", "prompt": "Implemented OAuth 2.0 or JWT flows", "skill_ids": ["oauth2", "jwt"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Course practice", "value": 1},
+        {"id": "shipped", "label": "Shipped auth flows", "value": 2},
+        {"id": "owned", "label": "Owned identity design", "value": 3}
+      ]},
+      {"id": "sec_scan", "prompt": "Integrated SAST or security scans into CI", "skill_ids": ["sast", "devsecops"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Ran local scans", "value": 1},
+        {"id": "shipped", "label": "Pipeline security gates", "value": 2},
+        {"id": "owned", "label": "Owned AppSec tooling", "value": 3}
+      ]},
+      {"id": "sec_pentest", "prompt": "Performed penetration tests or vulnerability reviews", "skill_ids": ["penetration-testing"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Lab challenges", "value": 1},
+        {"id": "shipped", "label": "Real assessments", "value": 2},
+        {"id": "owned", "label": "Led assessments", "value": 3}
+      ]},
+      {"id": "sec_code", "prompt": "Automated security tasks with Python", "skill_ids": ["python"], "options": [
+        {"id": "none", "label": "Not yet", "value": 0},
+        {"id": "course", "label": "Small scripts", "value": 1},
+        {"id": "shipped", "label": "Security tooling", "value": 2},
+        {"id": "owned", "label": "Owned automation", "value": 3}
+      ]}
+    ]
+  }
+}

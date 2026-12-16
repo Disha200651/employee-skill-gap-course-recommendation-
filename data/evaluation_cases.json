@@ -1,0 +1,148 @@
+{
+  "benchmark_version": "1.1",
+  "description": "Curated employee-role relevance judgments on the bundled + Kaggle-mapped catalog. Each relevant course closes at least one gap for the employee in that target role.",
+  "cases": [
+    {
+      "employee_id": "EMP-001",
+      "target_role": "ROLE-BE",
+      "relevant_courses": [
+        "CRS-BE-201",
+        "CRS-PY-201",
+        "CRS-DEV-101",
+        "CRS-BE-101",
+        "KG-UD-0038",
+        "KG-UD-0008"
+      ],
+      "note": "Backend Engineer gaps: FastAPI, Docker, Microservices + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-002",
+      "target_role": "ROLE-FS",
+      "relevant_courses": [
+        "CRS-FS-203",
+        "CRS-FS-101",
+        "CRS-FS-204",
+        "CRS-DB-101",
+        "CRS-FS-201",
+        "KG-UD-0038"
+      ],
+      "note": "Full-Stack gaps: TypeScript, Node.js, REST APIs, SQL + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-003",
+      "target_role": "ROLE-DA",
+      "relevant_courses": [
+        "CRS-DA-101",
+        "CRS-ML-101",
+        "KG-UD-0035",
+        "KG-UD-0042",
+        "KG-CR-0017"
+      ],
+      "note": "Data Analyst gaps: Python, pandas + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-004",
+      "target_role": "ROLE-MLE",
+      "relevant_courses": [
+        "CRS-ML-203",
+        "CRS-ML-101",
+        "KG-UD-0033",
+        "KG-UD-0015"
+      ],
+      "note": "ML Engineer gaps: scikit-learn, MLOps + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-005",
+      "target_role": "ROLE-DEVOPS",
+      "relevant_courses": [
+        "CRS-DEV-301",
+        "CRS-DEV-201",
+        "CRS-DEV-203",
+        "CRS-DEV-202",
+        "CRS-DEV-208",
+        "KG-CR-0004"
+      ],
+      "note": "DevOps gaps: Kubernetes, CI/CD, Terraform, Monitoring + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-006",
+      "target_role": "ROLE-QA",
+      "relevant_courses": [
+        "CRS-QA-101",
+        "CRS-QA-103",
+        "CRS-FS-101",
+        "CRS-QA-102",
+        "CRS-DEV-202",
+        "KG-UD-0040"
+      ],
+      "note": "QA Automation gaps: Test Automation, Playwright, API Testing, TypeScript, Unit Testing, CI/CD + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-007",
+      "target_role": "ROLE-CA",
+      "relevant_courses": [
+        "CRS-DEV-301",
+        "CRS-DEV-204",
+        "CRS-DEV-203",
+        "CRS-SEC-202",
+        "CRS-DEV-208",
+        "KG-UD-0016",
+        "KG-UD-0002"
+      ],
+      "note": "Cloud Architect gaps: AWS, Terraform, Microservices, Network Security, IAM, Monitoring + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-008",
+      "target_role": "ROLE-SEC",
+      "relevant_courses": [
+        "CRS-SEC-101",
+        "CRS-SEC-201",
+        "KG-UD-0020",
+        "KG-UD-0018",
+        "KG-UD-0010"
+      ],
+      "note": "Application Security gaps: OAuth 2.0, DevSecOps + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-010",
+      "target_role": "ROLE-MLE",
+      "relevant_courses": [
+        "CRS-ML-101",
+        "CRS-ML-203",
+        "CRS-ML-102",
+        "CRS-ML-201",
+        "CRS-DEV-101",
+        "KG-CR-0015",
+        "KG-CR-0013"
+      ],
+      "note": "Career switch to ML Engineer: Python, ML, Deep Learning, PyTorch, scikit-learn, MLOps, Docker + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-011",
+      "target_role": "ROLE-CA",
+      "relevant_courses": [
+        "CRS-DEV-301",
+        "CRS-DEV-203",
+        "CRS-DEV-201",
+        "CRS-DEV-204",
+        "CRS-SEC-202",
+        "KG-UD-0016",
+        "KG-UD-0011"
+      ],
+      "note": "Backend to Cloud Architect gaps: AWS, Kubernetes, Terraform, Docker, Network Security, IAM, Monitoring + Kaggle-mapped courses."
+    },
+    {
+      "employee_id": "EMP-012",
+      "target_role": "ROLE-DEVOPS",
+      "relevant_courses": [
+        "CRS-DEV-101",
+        "CRS-DEV-201",
+        "CRS-DEV-202",
+        "CRS-DEV-203",
+        "CRS-DEV-204",
+        "KG-UD-0016"
+      ],
+      "note": "QA to DevOps gaps: Docker, Kubernetes, CI/CD, Linux, Terraform, AWS, Bash, Monitoring + Kaggle-mapped courses."
+    }
+  ]
+}

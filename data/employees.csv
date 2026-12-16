@@ -1,0 +1,13 @@
+employee_id,name,email,current_role,department,years_experience,qualifications,raw_skills,target_role
+EMP-001,Aarav Sharma,aarav.sharma@example.com,Backend Developer,Engineering,4,B.Tech in Computer Science,py:4; postgres:3; rest api:4; docker:2; git:4; sql:3; redis:2; k8s:1,ROLE-BE
+EMP-002,Meera Iyer,meera.iyer@example.com,Frontend Developer,Engineering,3,B.E. in Information Technology,js:4; ts:3; reactjs:4; html css:4; git:3; rest api:3; sql:2; tailwind:2; next js:2,ROLE-FS
+EMP-003,Rohan Patel,rohan.patel@example.com,Data Analyst,Data,2,B.Sc. in Statistics,sql:4; data analysis:4; data viz:3; stats:3; py:2; pandas:2; postgres:3,ROLE-DA
+EMP-004,Sana Khan,sana.khan@example.com,ML Engineer,Data,6,M.Tech in Artificial Intelligence,py:5; ml:4; deep learning:4; pytorch:4; sklearn:3; sql:4; docker:3; pandas:4; stats:4; aws cloud:3,ROLE-MLE
+EMP-005,Vikram Desai,vikram.desai@example.com,Systems Engineer,Engineering,5,B.Tech in Electronics,docker:4; k8s:3; linux:4; ci/cd:3; bash:3; aws cloud:3; terrafrom:2; github actions:3; py:3; git:4,ROLE-DEVOPS
+EMP-006,Priya Nair,priya.nair@example.com,QA Analyst,Quality,3,B.Sc. in Computer Science,test automation:3; selenium:4; cypress:3; api testing:3; sql:3; js:4; ci/cd:2; py:2; playwright:1,ROLE-QA
+EMP-007,Ananya Rao,ananya.rao@example.com,Cloud Engineer,Engineering,8,M.Tech in Computer Networks,aws:4; docker:4; k8s:4; terraform:4; linux:4; network security:3; iam:3; monitoring:2; microservices:3; azure:3; gcp:2; py:3,ROLE-CA
+EMP-008,Kabir Singh,kabir.singh@example.com,Security Analyst,Security,5,B.Tech in Information Security,application security:4; oauth:3; jwt:4; sast:3; linux:4; penetration testing:3; network security:3; encryption:3; docker:3; py:3,ROLE-SEC
+EMP-009,Neha Verma,neha.verma@example.com,Full-Stack Developer,Engineering,5,B.Tech in Computer Science,ts:4; react:4; node js:4; rest api:4; html css:4; sql:4; git:4; docker:3; next js:3; tailwind:4; graphql:3,ROLE-FS
+EMP-010,Arjun Mehta,arjun.mehta@example.com,Junior Data Analyst,Data,1,B.Com in Analytics,py:3; pandas:4; numpy:3; sql:4; stats:4; ml:2; scikit learn:2; tensorflow:2; docker:2; git:3,ROLE-MLE
+EMP-011,Divya Kulkarni,divya.kulkarni@example.com,Backend Developer,Engineering,6,B.E. in Computer Science,java:4; spring:4; microservices:4; sql:4; docker:3; aws:3; linux:3; k8s:2; terraform:2,ROLE-CA
+EMP-012,Ishaan Gupta,ishaan.gupta@example.com,QA Engineer,Quality,4,B.Tech in Information Technology,py:4; selenium:4; test automation:4; api testing:3; sql:3; linux:3; git:4; docker:2; bash:2; ci/cd:2; playwright:3,ROLE-DEVOPS

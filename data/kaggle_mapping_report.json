@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-12-15T07:38:10.142506+00:00",
+  "sources": {
+    "job_roles_and_skills": {
+      "name": "Jobnity IT Job Roles Skills Taxonomy Clean Resumes",
+      "url": "https://www.kaggle.com/datasets/simplynidhi/jobnity-it-job-roles-skills-taxonomy-clean-resumes",
+      "download_url": "https://www.kaggle.com/api/v1/datasets/download/simplynidhi/jobnity-it-job-roles-skills-taxonomy-clean-resumes"
+    },
+    "courses": {
+      "name": "Multi-Platform Online Courses Dataset",
+      "url": "https://www.kaggle.com/datasets/everydaycodings/multi-platform-online-courses-dataset",
+      "download_url": "https://www.kaggle.com/api/v1/datasets/download/everydaycodings/multi-platform-online-courses-dataset",
+      "used_files": [
+        "Udemy.csv",
+        "Coursera.csv"
+      ]
+    }
+  },
+  "role_mapping": {
+    "source_roles_selected": 7,
+    "source_roles_available": 52,
+    "mapped_roles": [
+      {
+        "source_role_id": "R005",
+        "source_title": "Python Developer",
+        "app_role_code": "KG-R005",
+        "app_title": "Python Developer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Git",
+          "Python",
+          "REST APIs",
+          "SQL",
+          "Data Modeling"
+        ],
+        "preferred_skills": [
+          "Django",
+          "Docker",
+          "Linux"
+        ],
+        "source_url": "nan"
+      },
+      {
+        "source_role_id": "R006",
+        "source_title": "Java Developer",
+        "app_role_code": "KG-R006",
+        "app_title": "Java Developer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Git",
+          "Java",
+          "REST APIs",
+          "SQL",
+          "Data Modeling",
+          "Spring Boot"
+        ],
+        "preferred_skills": [
+          "Microservices",
+          "Docker",
+          "Linux"
+        ],
+        "source_url": "nan"
+      },
+      {
+        "source_role_id": "R028",
+        "source_title": "Data Scientist",
+        "app_role_code": "KG-R028",
+        "app_title": "Data Scientist",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Machine Learning",
+          "Python",
+          "SQL",
+          "Statistics",
+          "pandas",
+          "scikit-learn",
+          "Data Visualization"
+        ],
+        "preferred_skills": [
+          "Git"
+        ],
+        "source_url": "https://www.onetonline.org/link/summary/15-1221.00"
+      },
+      {
+        "source_role_id": "R029",
+        "source_title": "Data Engineer",
+        "app_role_code": "KG-R029",
+        "app_title": "Data Engineer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "Statistics",
+          "Data Visualization"
+        ],
+        "preferred_skills": [
+          "Git"
+        ],
+        "source_url": "https://www.onetonline.org/link/summary/15-1243.00"
+      },
+      {
+        "source_role_id": "R031",
+        "source_title": "AI Engineer",
+        "app_role_code": "KG-R031",
+        "app_title": "AI Engineer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "Statistics",
+          "Data Visualization"
+        ],
+        "preferred_skills": [
+          "Git"
+        ],
+        "source_url": "nan"
+      },
+      {
+        "source_role_id": "R032",
+        "source_title": "NLP Engineer",
+        "app_role_code": "KG-R032",
+        "app_title": "NLP Engineer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "Statistics",
+          "Data Visualization"
+        ],
+        "preferred_skills": [
+          "Git"
+        ],
+        "source_url": "nan"
+      },
+      {
+        "source_role_id": "R034",
+        "source_title": "MLOps Engineer",
+        "app_role_code": "KG-R034",
+        "app_title": "MLOps Engineer",
+        "seniority_level": "Mid-Level",
+        "required_skills": [
+          "Python",
+          "SQL",
+          "Statistics",
+          "Data Visualization"
+        ],
+        "preferred_skills": [
+          "Git"
+        ],
+        "source_url": "nan"
+      }
+    ]
+  },
+  "course_mapping": {
+    "candidates_considered": 2396,
+    "selected_total": 64,
+    "by_provider": {
+      "DeepLearning.AI": 5,
+      "Amazon Web Services": 1,
+      "Google": 6,
+      "University of Toronto": 1,
+      "Google Cloud": 2,
+      "Multiple educators": 1,
+      "University of Michigan": 2,
+      "Udemy": 46
+    },
+    "by_source": {
+      "Coursera": 18,
+      "Udemy": 46
+    },
+    "distinct_skills_covered": 50,
+    "target_skill_order": [
+      "sql",
+      "python",
+      "git",
+      "data-visualization",
+      "docker",
+      "statistics",
+      "rest-apis",
+      "aws",
+      "ci-cd",
+      "data-modeling",
+      "kubernetes",
+      "machine-learning",
+      "microservices",
+      "linux",
+      "monitoring",
+      "pandas",
+      "scikit-learn",
+      "terraform",
+      "typescript",
+      "devsecops",
+      "iam",
+      "network-security",
+      "postgresql",
+      "unit-testing",
+      "api-testing",
+      "application-security",
+      "bash",
+      "data-analysis",
+      "deep-learning",
+      "fastapi"
+    ],
+    "level_mapping": {
+      "Udemy All Levels": "Intermediate",
+      "Udemy Expert": "Advanced",
+      "Coursera Mixed": "Intermediate",
+      "Duration buckets": {
+        "less than 2 hours": 2.0,
+        "1 - 4 weeks": 8.0,
+        "1 - 3 months": 24.0,
+        "3 - 6 months": 48.0,
+        "6 - 12 months": 96.0
+      }
+    }
+  },
+  "output_files": [
+    "kaggle_roles.csv",
+    "kaggle_courses.csv",
+    "kaggle_mapping_report.json"
+  ]
+}

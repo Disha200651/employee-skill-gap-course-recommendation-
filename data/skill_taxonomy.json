@@ -1,0 +1,1099 @@
+{
+  "version": "2.0",
+  "description": "Canonical ESCO/O*NET-aligned skill taxonomy with domains, aliases, and prerequisite edges.",
+  "categories": [
+    "Programming",
+    "Backend & APIs",
+    "Frontend & UI",
+    "Data & ML",
+    "Cloud & DevOps",
+    "Databases",
+    "Testing & QA",
+    "Security"
+  ],
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Programming",
+      "aliases": [
+        "py",
+        "python3",
+        "python 3"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Programming",
+      "aliases": [
+        "js",
+        "java script",
+        "ecmascript",
+        "es6"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Programming",
+      "aliases": [
+        "ts",
+        "type script"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "Programming",
+      "aliases": [
+        "core java",
+        "java 8",
+        "java 11",
+        "java 17"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "Programming",
+      "aliases": [
+        "ansi sql",
+        "structured query language",
+        "sql queries"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "bash",
+      "name": "Bash",
+      "category": "Programming",
+      "aliases": [
+        "sh",
+        "shell script",
+        "shell scripting",
+        "bash scripting"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "rest-apis",
+      "name": "REST APIs",
+      "category": "Backend & APIs",
+      "aliases": [
+        "rest",
+        "rest api",
+        "restful",
+        "restful api",
+        "restful services",
+        "api design"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
+      "category": "Backend & APIs",
+      "aliases": [
+        "graph ql",
+        "apollo graphql"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "rest-apis"
+      ]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "Backend & APIs",
+      "aliases": [
+        "fast api",
+        "fastapi framework"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "python",
+        "rest-apis"
+      ]
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "category": "Backend & APIs",
+      "aliases": [
+        "drf",
+        "django rest framework",
+        "django framework"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "Backend & APIs",
+      "aliases": [
+        "node",
+        "node js",
+        "node.js",
+        "nodejs",
+        "express",
+        "express.js",
+        "express js"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "spring-boot",
+      "name": "Spring Boot",
+      "category": "Backend & APIs",
+      "aliases": [
+        "spring",
+        "springboot",
+        "spring boot framework"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "java"
+      ]
+    },
+    {
+      "id": "microservices",
+      "name": "Microservices",
+      "category": "Backend & APIs",
+      "aliases": [
+        "micro services",
+        "microservice",
+        "microservice architecture",
+        "service oriented architecture"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "rest-apis",
+        "docker"
+      ]
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "category": "Backend & APIs",
+      "aliases": [
+        "apache kafka",
+        "kafka streams",
+        "event streaming"
+      ],
+      "domain": "Backend",
+      "occupational_domain": "Backend",
+      "prerequisite_skill_ids": [
+        "microservices"
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Frontend & UI",
+      "aliases": [
+        "reactjs",
+        "react.js",
+        "react js",
+        "react hooks"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "category": "Frontend & UI",
+      "aliases": [
+        "angularjs",
+        "angular 2+",
+        "angular cli"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "vuejs",
+      "name": "Vue.js",
+      "category": "Frontend & UI",
+      "aliases": [
+        "vue",
+        "vue js",
+        "vue.js",
+        "vue3",
+        "vue 3"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "html-css",
+      "name": "HTML/CSS",
+      "category": "Frontend & UI",
+      "aliases": [
+        "html",
+        "css",
+        "html5",
+        "css3",
+        "html css",
+        "html/css",
+        "html and css"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "category": "Frontend & UI",
+      "aliases": [
+        "tailwind",
+        "tailwindcss",
+        "tailwind css"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": [
+        "html-css"
+      ]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "category": "Frontend & UI",
+      "aliases": [
+        "next",
+        "next js",
+        "next.js",
+        "nextjs"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": [
+        "react"
+      ]
+    },
+    {
+      "id": "redux",
+      "name": "Redux",
+      "category": "Frontend & UI",
+      "aliases": [
+        "redux toolkit",
+        "react redux",
+        "redux store"
+      ],
+      "domain": "Frontend",
+      "occupational_domain": "Frontend",
+      "prerequisite_skill_ids": [
+        "react"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "category": "Data & ML",
+      "aliases": [
+        "ml",
+        "machine learning models",
+        "supervised learning",
+        "predictive modeling"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "deep-learning",
+      "name": "Deep Learning",
+      "category": "Data & ML",
+      "aliases": [
+        "dl",
+        "deep neural networks",
+        "neural networks",
+        "deep learning models"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "machine-learning",
+        "python"
+      ]
+    },
+    {
+      "id": "tensorflow",
+      "name": "TensorFlow",
+      "category": "Data & ML",
+      "aliases": [
+        "tf",
+        "tensorflow 2",
+        "keras",
+        "tf keras"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "category": "Data & ML",
+      "aliases": [
+        "torch",
+        "py torch",
+        "pytorch lightning"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "category": "Data & ML",
+      "aliases": [
+        "sklearn",
+        "scikit learn",
+        "sci-kit learn",
+        "scikitlearn"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "python",
+        "machine-learning"
+      ]
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "category": "Data & ML",
+      "aliases": [
+        "python pandas",
+        "dataframes",
+        "pandas library"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "category": "Data & ML",
+      "aliases": [
+        "np",
+        "numerical python",
+        "numpy arrays"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data Analysis",
+      "category": "Data & ML",
+      "aliases": [
+        "data analytics",
+        "exploratory data analysis",
+        "eda",
+        "data analysis techniques"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "statistics"
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "name": "Data Visualization",
+      "category": "Data & ML",
+      "aliases": [
+        "data viz",
+        "visualization",
+        "dashboards",
+        "power bi",
+        "tableau",
+        "data visualization tools"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "data-analysis"
+      ]
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "Data & ML",
+      "aliases": [
+        "stats",
+        "statistical analysis",
+        "probability",
+        "hypothesis testing"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "nlp",
+      "name": "NLP",
+      "category": "Data & ML",
+      "aliases": [
+        "natural language processing",
+        "text mining",
+        "llm",
+        "large language models",
+        "transformers"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps",
+      "category": "Data & ML",
+      "aliases": [
+        "ml ops",
+        "model deployment",
+        "ml lifecycle",
+        "mlflow",
+        "model serving"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "docker",
+        "machine-learning"
+      ]
+    },
+    {
+      "id": "feature-engineering",
+      "name": "Feature Engineering",
+      "category": "Data & ML",
+      "aliases": [
+        "feature selection",
+        "feature extraction",
+        "feature engineering techniques"
+      ],
+      "domain": "Data & ML",
+      "occupational_domain": "Data & ML",
+      "prerequisite_skill_ids": [
+        "pandas",
+        "machine-learning"
+      ]
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "amazon web services",
+        "aws cloud",
+        "amazon aws",
+        "ec2",
+        "s3",
+        "lambda"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "microsoft azure",
+        "azure cloud",
+        "az 900"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "gcp",
+      "name": "GCP",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "google cloud",
+        "google cloud platform",
+        "gcloud"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "docker containers",
+        "containerization",
+        "containers",
+        "docker compose"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "linux"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "k8s",
+        "kube",
+        "kuberneties",
+        "kubernetes cluster",
+        "eks",
+        "aks",
+        "gke"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "docker",
+        "linux"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "terrafrom",
+        "terraform cloud",
+        "infrastructure as code",
+        "iac",
+        "terraform modules"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "linux"
+      ]
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI/CD",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "cicd",
+        "ci/cd",
+        "ci cd",
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment",
+        "deployment pipelines"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "git"
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "unix",
+        "linux administration",
+        "ubuntu",
+        "rhel"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "jenkins pipeline",
+        "jenkinsfile"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "ci-cd"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "github action",
+        "gh actions",
+        "github workflows"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "ci-cd"
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "prometheus",
+        "grafana",
+        "observability",
+        "logging",
+        "datadog",
+        "cloudwatch"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "linux"
+      ]
+    },
+    {
+      "id": "ansible",
+      "name": "Ansible",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "ansible playbooks",
+        "configuration management"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": [
+        "linux"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Cloud & DevOps",
+      "aliases": [
+        "gitlab",
+        "github",
+        "version control",
+        "git workflows",
+        "git scm"
+      ],
+      "domain": "Cloud & DevOps",
+      "occupational_domain": "Cloud & DevOps",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "aliases": [
+        "postgres",
+        "postgress",
+        "postgre sql",
+        "postgresql database",
+        "psql"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "category": "Databases",
+      "aliases": [
+        "my sql",
+        "mariadb",
+        "mysql database"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "Databases",
+      "aliases": [
+        "mongo",
+        "mongo db",
+        "mongoose",
+        "mongodb atlas"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "Databases",
+      "aliases": [
+        "redis cache",
+        "in-memory cache",
+        "caching"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "sql-server",
+      "name": "SQL Server",
+      "category": "Databases",
+      "aliases": [
+        "mssql",
+        "microsoft sql server",
+        "t-sql",
+        "tsql"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "data-modeling",
+      "name": "Data Modeling",
+      "category": "Databases",
+      "aliases": [
+        "data models",
+        "database design",
+        "schema design",
+        "er modeling",
+        "dimensional modeling",
+        "normalization"
+      ],
+      "domain": "Databases",
+      "occupational_domain": "Databases",
+      "prerequisite_skill_ids": [
+        "sql"
+      ]
+    },
+    {
+      "id": "unit-testing",
+      "name": "Unit Testing",
+      "category": "Testing & QA",
+      "aliases": [
+        "unit tests",
+        "unit test",
+        "jest",
+        "pytest",
+        "junit",
+        "unittest"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "integration-testing",
+      "name": "Integration Testing",
+      "category": "Testing & QA",
+      "aliases": [
+        "integration tests",
+        "integration test",
+        "e2e testing",
+        "end-to-end testing",
+        "end to end testing"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "unit-testing"
+      ]
+    },
+    {
+      "id": "test-automation",
+      "name": "Test Automation",
+      "category": "Testing & QA",
+      "aliases": [
+        "automation testing",
+        "automated testing",
+        "qa automation",
+        "test automation frameworks"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "unit-testing"
+      ]
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "category": "Testing & QA",
+      "aliases": [
+        "selenium webdriver",
+        "selenium ide"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "Testing & QA",
+      "aliases": [
+        "playwright test",
+        "ms playwright",
+        "microsoft playwright"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "typescript"
+      ]
+    },
+    {
+      "id": "cypress",
+      "name": "Cypress",
+      "category": "Testing & QA",
+      "aliases": [
+        "cypress io",
+        "cypress test",
+        "cypress framework"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "api-testing",
+      "name": "API Testing",
+      "category": "Testing & QA",
+      "aliases": [
+        "api test",
+        "api tests",
+        "rest api testing",
+        "postman",
+        "contract testing"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": [
+        "rest-apis"
+      ]
+    },
+    {
+      "id": "performance-testing",
+      "name": "Performance Testing",
+      "category": "Testing & QA",
+      "aliases": [
+        "load testing",
+        "stress testing",
+        "jmeter",
+        "k6",
+        "performance engineering"
+      ],
+      "domain": "Testing & QA",
+      "occupational_domain": "Testing & QA",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "oauth2",
+      "name": "OAuth 2.0",
+      "category": "Security",
+      "aliases": [
+        "oauth",
+        "oauth 2",
+        "oauth2",
+        "openid connect",
+        "oidc"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": [
+        "rest-apis"
+      ]
+    },
+    {
+      "id": "jwt",
+      "name": "JWT",
+      "category": "Security",
+      "aliases": [
+        "json web token",
+        "json web tokens",
+        "access tokens"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "application-security",
+      "name": "Application Security",
+      "category": "Security",
+      "aliases": [
+        "appsec",
+        "secure coding",
+        "owasp",
+        "application security practices"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "iam",
+      "name": "IAM",
+      "category": "Security",
+      "aliases": [
+        "identity and access management",
+        "access management",
+        "rbac",
+        "least privilege"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "encryption",
+      "name": "Encryption",
+      "category": "Security",
+      "aliases": [
+        "cryptography",
+        "tls",
+        "ssl",
+        "data encryption",
+        "hashing"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "network-security",
+      "name": "Network Security",
+      "category": "Security",
+      "aliases": [
+        "firewalls",
+        "network protection",
+        "zero trust",
+        "vpn"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": []
+    },
+    {
+      "id": "sast",
+      "name": "SAST",
+      "category": "Security",
+      "aliases": [
+        "static application security testing",
+        "code scanning",
+        "sonarqube",
+        "snyk"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": [
+        "application-security"
+      ]
+    },
+    {
+      "id": "penetration-testing",
+      "name": "Penetration Testing",
+      "category": "Security",
+      "aliases": [
+        "pen testing",
+        "pentesting",
+        "ethical hacking",
+        "security testing",
+        "vulnerability assessment"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": [
+        "network-security"
+      ]
+    },
+    {
+      "id": "devsecops",
+      "name": "DevSecOps",
+      "category": "Security",
+      "aliases": [
+        "dev sec ops",
+        "secure ci/cd",
+        "security automation",
+        "secure pipelines"
+      ],
+      "domain": "Security",
+      "occupational_domain": "Security",
+      "prerequisite_skill_ids": [
+        "ci-cd",
+        "application-security"
+      ]
+    }
+  ],
+  "domains": [
+    "Backend",
+    "Frontend",
+    "Data & ML",
+    "Cloud & DevOps",
+    "Databases",
+    "Testing & QA",
+    "Security"
+  ]
+}

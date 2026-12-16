@@ -1,0 +1,8 @@
+role_id,title,department,seniority_level,required_skills,preferred_skills,summary
+KG-R005,Python Developer,Engineering,Mid-Level,Git:5:4; Python:5:5; REST APIs:5:4; SQL:5:4; Data Modeling:4:4,Django; Docker; Linux,"Specializes in writing backend logic, automation scripts, and APIs using the Python programming language."
+KG-R006,Java Developer,Engineering,Mid-Level,Git:5:4; Java:5:5; REST APIs:5:4; SQL:5:4; Data Modeling:4:4; Spring Boot:4:4,Microservices; Docker; Linux,"Designs and develops robust, enterprise-grade backend applications using Java."
+KG-R028,Data Scientist,Data,Mid-Level,Machine Learning:5:4; Python:5:4; SQL:5:4; Statistics:4:4; pandas:4:4; scikit-learn:4:4; Data Visualization:3:4,Git,Uses statistical methods and machine learning algorithms to extract insights from complex data.
+KG-R029,Data Engineer,Data,Mid-Level,Python:5:4; SQL:5:4; Statistics:4:4; Data Visualization:3:4,Git,Builds and maintains scalable data pipelines and architectures for data ingestion and processing.
+KG-R031,AI Engineer,Data,Mid-Level,Python:5:4; SQL:5:4; Statistics:4:4; Data Visualization:3:4,Git,Develops intelligent algorithms and applications utilizing deep learning and neural networks.
+KG-R032,NLP Engineer,Data,Mid-Level,Python:5:4; SQL:5:4; Statistics:4:4; Data Visualization:3:4,Git,Specializes in developing algorithms that enable computers to understand and process human language.
+KG-R034,MLOps Engineer,Data,Mid-Level,Python:5:4; SQL:5:4; Statistics:4:4; Data Visualization:3:4,Git,"Focuses on the deployment, monitoring, and operationalization of machine learning models."

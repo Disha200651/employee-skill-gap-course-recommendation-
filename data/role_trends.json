@@ -1,0 +1,209 @@
+{
+  "version": "1.0",
+  "updated": "2026-12",
+  "source_note": "Structured role-demand metadata informed by the Jobnity IT roles and skills taxonomy (Kaggle) and current hiring signals.",
+  "tier_labels": {
+    "core": "Core Requirement",
+    "rising": "Rising / High-Demand",
+    "nice": "Nice-to-Have"
+  },
+  "momentum_labels": {
+    "high_growth": "High Growth",
+    "steady": "Steady",
+    "foundational": "Foundational"
+  },
+  "skill_momentum_defaults": {
+    "python": "high_growth",
+    "sql": "foundational",
+    "git": "foundational",
+    "linux": "foundational",
+    "bash": "foundational",
+    "html-css": "foundational",
+    "javascript": "steady",
+    "typescript": "steady",
+    "java": "steady",
+    "rest-apis": "steady",
+    "fastapi": "high_growth",
+    "django": "steady",
+    "nodejs": "steady",
+    "microservices": "high_growth",
+    "kafka": "high_growth",
+    "react": "steady",
+    "nextjs": "high_growth",
+    "tailwind-css": "steady",
+    "machine-learning": "high_growth",
+    "deep-learning": "high_growth",
+    "pytorch": "high_growth",
+    "tensorflow": "steady",
+    "scikit-learn": "steady",
+    "nlp": "high_growth",
+    "mlops": "high_growth",
+    "pandas": "steady",
+    "data-analysis": "steady",
+    "data-visualization": "steady",
+    "statistics": "foundational",
+    "aws": "steady",
+    "azure": "steady",
+    "gcp": "steady",
+    "docker": "steady",
+    "kubernetes": "high_growth",
+    "terraform": "high_growth",
+    "ci-cd": "steady",
+    "github-actions": "high_growth",
+    "monitoring": "steady",
+    "postgresql": "steady",
+    "data-modeling": "steady",
+    "test-automation": "steady",
+    "playwright": "high_growth",
+    "api-testing": "steady",
+    "unit-testing": "foundational",
+    "application-security": "steady",
+    "oauth2": "steady",
+    "jwt": "steady",
+    "sast": "high_growth",
+    "devsecops": "high_growth",
+    "penetration-testing": "steady",
+    "network-security": "steady",
+    "iam": "steady"
+  },
+  "roles": {
+    "ROLE-BE": {
+      "outlook": "API and platform roles stay steady; cloud-native and FastAPI skills grow fastest.",
+      "market_growth_pct": 8.4,
+      "skills": {
+        "Python": {"tier": "core", "momentum": "foundational", "demand_pct": 96, "note": "Primary backend language across services and automation."},
+        "REST APIs": {"tier": "core", "momentum": "steady", "demand_pct": 94, "note": "API design remains the baseline for backend work."},
+        "SQL": {"tier": "core", "momentum": "foundational", "demand_pct": 92, "note": "Query fluency is expected in almost every backend interview."},
+        "PostgreSQL": {"tier": "core", "momentum": "steady", "demand_pct": 86, "note": "Most requested open-source relational database."},
+        "Docker": {"tier": "core", "momentum": "high_growth", "demand_pct": 88, "note": "Container packaging is now standard delivery."},
+        "FastAPI": {"tier": "rising", "momentum": "high_growth", "demand_pct": 78, "note": "Fast-growing typed Python API framework."},
+        "Microservices": {"tier": "rising", "momentum": "high_growth", "demand_pct": 74, "note": "Service decomposition and event-driven design demand rises."},
+        "Git": {"tier": "core", "momentum": "foundational", "demand_pct": 95, "note": "Baseline collaboration tool."},
+        "Redis": {"tier": "nice", "momentum": "high_growth", "demand_pct": 62, "note": "Common caching and queue layer."},
+        "Kafka": {"tier": "nice", "momentum": "high_growth", "demand_pct": 68, "note": "Event streaming appears in scale-focused roles."},
+        "Unit Testing": {"tier": "rising", "momentum": "steady", "demand_pct": 72, "note": "Test discipline is increasingly expected from backend engineers."},
+        "CI/CD": {"tier": "rising", "momentum": "high_growth", "demand_pct": 82, "note": "Delivery automation is a common differentiator."}
+      }
+    },
+    "ROLE-FS": {
+      "outlook": "Full-stack demand is steady; typed React, Next.js, and container skills carry a premium.",
+      "market_growth_pct": 6.1,
+      "skills": {
+        "TypeScript": {"tier": "core", "momentum": "steady", "demand_pct": 88, "note": "Typed JavaScript is now the default in modern web teams."},
+        "React": {"tier": "core", "momentum": "steady", "demand_pct": 91, "note": "Most requested frontend library."},
+        "Node.js": {"tier": "core", "momentum": "steady", "demand_pct": 83, "note": "Shared-language backend runtime for web products."},
+        "REST APIs": {"tier": "core", "momentum": "steady", "demand_pct": 92, "note": "Frontend-backend integration core skill."},
+        "HTML/CSS": {"tier": "core", "momentum": "foundational", "demand_pct": 90, "note": "Layout and accessibility fundamentals."},
+        "SQL": {"tier": "core", "momentum": "foundational", "demand_pct": 89, "note": "Data persistence basics."},
+        "Git": {"tier": "core", "momentum": "foundational", "demand_pct": 94, "note": "Version control baseline."},
+        "Next.js": {"tier": "rising", "momentum": "high_growth", "demand_pct": 76, "note": "Server rendering and routing demand grows."},
+        "Tailwind CSS": {"tier": "rising", "momentum": "steady", "demand_pct": 71, "note": "Common utility-first styling system."},
+        "Docker": {"tier": "rising", "momentum": "high_growth", "demand_pct": 84, "note": "Full-stack engineers increasingly own local and deploy containers."},
+        "GraphQL": {"tier": "nice", "momentum": "steady", "demand_pct": 58, "note": "Useful for API-heavy product teams."}
+      }
+    },
+    "ROLE-DA": {
+      "outlook": "Analytics hiring is steady; Python and ML literacy lift analysts into higher-value work.",
+      "market_growth_pct": 5.3,
+      "skills": {
+        "SQL": {"tier": "core", "momentum": "foundational", "demand_pct": 95, "note": "Primary analytics query language."},
+        "Data Analysis": {"tier": "core", "momentum": "steady", "demand_pct": 91, "note": "Core problem framing and investigation skill."},
+        "Data Visualization": {"tier": "core", "momentum": "steady", "demand_pct": 85, "note": "Most roles expect dashboard or chart delivery."},
+        "Statistics": {"tier": "core", "momentum": "foundational", "demand_pct": 88, "note": "Needed for trustworthy inference."},
+        "Python": {"tier": "core", "momentum": "high_growth", "demand_pct": 93, "note": "Python analytics demand continues to rise."},
+        "pandas": {"tier": "core", "momentum": "steady", "demand_pct": 82, "note": "Common dataframe tool for analysis."},
+        "PostgreSQL": {"tier": "nice", "momentum": "steady", "demand_pct": 86, "note": "Frequent warehouse and product database."},
+        "Data Modeling": {"tier": "rising", "momentum": "steady", "demand_pct": 74, "note": "Metric and schema design is increasingly valued."},
+        "Machine Learning": {"tier": "nice", "momentum": "high_growth", "demand_pct": 92, "note": "Useful for predictive analytics work."}
+      }
+    },
+    "ROLE-MLE": {
+      "outlook": "ML engineering grows strongly; production MLOps and deep learning depth command the highest demand.",
+      "market_growth_pct": 18.7,
+      "skills": {
+        "Python": {"tier": "core", "momentum": "high_growth", "demand_pct": 96, "note": "Default ML implementation language."},
+        "Machine Learning": {"tier": "core", "momentum": "high_growth", "demand_pct": 94, "note": "Core modeling and evaluation foundation."},
+        "Deep Learning": {"tier": "core", "momentum": "high_growth", "demand_pct": 89, "note": "Neural methods dominate new ML systems."},
+        "PyTorch": {"tier": "rising", "momentum": "high_growth", "demand_pct": 84, "note": "Fast-growing research and production framework."},
+        "scikit-learn": {"tier": "core", "momentum": "steady", "demand_pct": 81, "note": "Standard baseline modeling library."},
+        "MLOps": {"tier": "rising", "momentum": "high_growth", "demand_pct": 87, "note": "Deployment, monitoring, and lifecycle skills are scarce."},
+        "Docker": {"tier": "core", "momentum": "steady", "demand_pct": 86, "note": "Model packaging baseline."},
+        "SQL": {"tier": "core", "momentum": "foundational", "demand_pct": 91, "note": "Feature and label extraction baseline."},
+        "TensorFlow": {"tier": "nice", "momentum": "steady", "demand_pct": 76, "note": "Still common in established production stacks."},
+        "Kubernetes": {"tier": "nice", "momentum": "high_growth", "demand_pct": 86, "note": "Scaling model serving workloads."},
+        "AWS": {"tier": "nice", "momentum": "steady", "demand_pct": 91, "note": "Frequent cloud target."},
+        "NLP": {"tier": "rising", "momentum": "high_growth", "demand_pct": 88, "note": "LLM and text systems expand NLP demand."}
+      }
+    },
+    "ROLE-DEVOPS": {
+      "outlook": "Platform and DevOps demand is strong; Kubernetes, Terraform, and automated pipelines remain growth skills.",
+      "market_growth_pct": 12.2,
+      "skills": {
+        "Docker": {"tier": "core", "momentum": "steady", "demand_pct": 91, "note": "Container baseline for delivery."},
+        "Kubernetes": {"tier": "core", "momentum": "high_growth", "demand_pct": 90, "note": "Orchestration demand continues to expand."},
+        "CI/CD": {"tier": "core", "momentum": "steady", "demand_pct": 88, "note": "Release automation core skill."},
+        "Linux": {"tier": "core", "momentum": "foundational", "demand_pct": 92, "note": "Systems foundation."},
+        "Terraform": {"tier": "rising", "momentum": "high_growth", "demand_pct": 84, "note": "Infrastructure as code is now standard."},
+        "AWS": {"tier": "core", "momentum": "steady", "demand_pct": 94, "note": "Most requested cloud platform."},
+        "Bash": {"tier": "core", "momentum": "foundational", "demand_pct": 84, "note": "Automation glue across tooling."},
+        "Monitoring": {"tier": "rising", "momentum": "steady", "demand_pct": 79, "note": "Observability ownership moves left."},
+        "GitHub Actions": {"tier": "rising", "momentum": "high_growth", "demand_pct": 80, "note": "Fast-growing pipeline platform."},
+        "Jenkins": {"tier": "nice", "momentum": "steady", "demand_pct": 64, "note": "Still common in enterprise pipelines."},
+        "Ansible": {"tier": "nice", "momentum": "steady", "demand_pct": 68, "note": "Configuration automation option."},
+        "Python": {"tier": "nice", "momentum": "high_growth", "demand_pct": 95, "note": "Automation and platform scripting."}
+      }
+    },
+    "ROLE-QA": {
+      "outlook": "QA automation is stable; Playwright, API testing, and pipeline-integrated quality gates are rising.",
+      "market_growth_pct": 7.1,
+      "skills": {
+        "Test Automation": {"tier": "core", "momentum": "steady", "demand_pct": 90, "note": "Automation remains the core of QA engineering."},
+        "Playwright": {"tier": "rising", "momentum": "high_growth", "demand_pct": 78, "note": "Rapidly growing modern browser automation tool."},
+        "API Testing": {"tier": "core", "momentum": "steady", "demand_pct": 84, "note": "Service-level validation is essential."},
+        "TypeScript": {"tier": "core", "momentum": "steady", "demand_pct": 87, "note": "Common language for modern test frameworks."},
+        "Unit Testing": {"tier": "core", "momentum": "foundational", "demand_pct": 83, "note": "Quality baseline across teams."},
+        "CI/CD": {"tier": "core", "momentum": "steady", "demand_pct": 86, "note": "Quality gates run in delivery pipelines."},
+        "SQL": {"tier": "core", "momentum": "foundational", "demand_pct": 89, "note": "Test data and validation queries."},
+        "Cypress": {"tier": "nice", "momentum": "steady", "demand_pct": 70, "note": "Popular JS end-to-end framework."},
+        "Selenium": {"tier": "nice", "momentum": "foundational", "demand_pct": 75, "note": "Widely installed legacy automation skill."},
+        "Performance Testing": {"tier": "rising", "momentum": "steady", "demand_pct": 66, "note": "Load and reliability testing demand grows."},
+        "Python": {"tier": "nice", "momentum": "high_growth", "demand_pct": 94, "note": "Common test and tooling language."}
+      }
+    },
+    "ROLE-CA": {
+      "outlook": "Cloud architecture demand grows; Kubernetes, Terraform, and DevSecOps are the highest-momentum skills.",
+      "market_growth_pct": 14.5,
+      "skills": {
+        "AWS": {"tier": "core", "momentum": "steady", "demand_pct": 94, "note": "Market-leading cloud platform."},
+        "Kubernetes": {"tier": "core", "momentum": "high_growth", "demand_pct": 90, "note": "Container orchestration standard."},
+        "Terraform": {"tier": "core", "momentum": "high_growth", "demand_pct": 87, "note": "Multi-cloud infrastructure automation."},
+        "Microservices": {"tier": "core", "momentum": "steady", "demand_pct": 76, "note": "Architecture decomposition skill."},
+        "Docker": {"tier": "core", "momentum": "steady", "demand_pct": 89, "note": "Workload packaging baseline."},
+        "Network Security": {"tier": "core", "momentum": "steady", "demand_pct": 81, "note": "Secure cloud boundaries are mandatory."},
+        "IAM": {"tier": "rising", "momentum": "steady", "demand_pct": 79, "note": "Identity design is a growing architecture focus."},
+        "Monitoring": {"tier": "core", "momentum": "steady", "demand_pct": 80, "note": "Observability is part of platform design."},
+        "Azure": {"tier": "nice", "momentum": "steady", "demand_pct": 83, "note": "Strong enterprise multi-cloud option."},
+        "GCP": {"tier": "nice", "momentum": "steady", "demand_pct": 72, "note": "Third major cloud provider."},
+        "DevSecOps": {"tier": "rising", "momentum": "high_growth", "demand_pct": 82, "note": "Security automation demand rises."},
+        "Python": {"tier": "nice", "momentum": "high_growth", "demand_pct": 95, "note": "Automation and platform tooling."}
+      }
+    },
+    "ROLE-SEC": {
+      "outlook": "Application security demand grows steadily; SAST and DevSecOps are the fastest-moving skills.",
+      "market_growth_pct": 11.3,
+      "skills": {
+        "Application Security": {"tier": "core", "momentum": "steady", "demand_pct": 88, "note": "Core secure-development skill."},
+        "OAuth 2.0": {"tier": "core", "momentum": "steady", "demand_pct": 81, "note": "Modern identity flow baseline."},
+        "JWT": {"tier": "core", "momentum": "steady", "demand_pct": 77, "note": "Token-based auth appears in most apps."},
+        "SAST": {"tier": "rising", "momentum": "high_growth", "demand_pct": 74, "note": "Code scanning adoption rises with AppSec programs."},
+        "Penetration Testing": {"tier": "core", "momentum": "steady", "demand_pct": 75, "note": "Hands-on validation remains valued."},
+        "DevSecOps": {"tier": "rising", "momentum": "high_growth", "demand_pct": 82, "note": "Security automation in CI/CD is expanding."},
+        "Python": {"tier": "core", "momentum": "high_growth", "demand_pct": 95, "note": "Security automation and tooling language."},
+        "Network Security": {"tier": "nice", "momentum": "steady", "demand_pct": 80, "note": "Broadens application security context."},
+        "Encryption": {"tier": "nice", "momentum": "foundational", "demand_pct": 82, "note": "Cryptography fundamentals."},
+        "IAM": {"tier": "rising", "momentum": "steady", "demand_pct": 79, "note": "Access design grows in importance."},
+        "Docker": {"tier": "nice", "momentum": "steady", "demand_pct": 88, "note": "Container security context."}
+      }
+    }
+  }
+}
